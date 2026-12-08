@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+
+export const metadata: Metadata = { title: "Privacy Policy", alternates: { canonical: "/privacy-policy" } };
+export default function PrivacyPage() { return <><Header /><main className="mx-auto max-w-3xl px-4 py-14 sm:px-8"><h1 className="text-3xl font-semibold">Privacy Policy</h1><div className="mt-6 space-y-5 text-sm leading-7 text-slate-600"><p>Receipt information, saved landlord profiles, tenants, logos, and receipt history are stored locally in your browser. The generator does not submit this information to a server or save it in a database.</p><p>Your saved information remains in this browser until you delete it or clear browser data. Use the JSON backup in Receipt History to save a copy before clearing your browser cache. Downloaded PDFs and backups remain on your device and are subject to your own device and storage practices.</p><p>We do not intentionally collect tenant or landlord names entered in the generator. Anyone with access to this browser profile may be able to access its locally saved receipt information.</p></div></main><Footer /></>; }
